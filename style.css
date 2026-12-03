@@ -716,3 +716,151 @@ footer p {
         grid-template-columns: 1fr;
     }
 }
+
+/* ISLAND DISCOVERY SECTION */
+
+.island-discovery {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(135deg, #f5f0e8, #e8d8c5);
+    color: #38251e;
+}
+
+.discovery-heading span {
+    color: #69301f;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.discovery-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 45px);
+    margin: 18px 0;
+}
+
+.discovery-heading h2 em {
+    color: #9a5b38;
+}
+
+.discovery-heading p {
+    color: #75645a;
+    margin-bottom: 35px;
+}
+
+.discovery-card {
+    max-width: 650px;
+    margin: auto;
+    padding: 45px 30px;
+    background: rgba(255,255,255,0.75);
+    border: 1px solid rgba(105,48,31,0.15);
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(56,37,30,0.10);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.discovery-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(56,37,30,0.17);
+}
+
+.discovery-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.discovery-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #69301f;
+}
+
+.discovery-card p {
+    line-height: 1.8;
+    color: #75645a;
+    margin: 15px 0 25px;
+}
+
+.discovery-card button {
+    padding: 13px 28px;
+    background: #69301f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.discovery-card button:hover {
+    background: #38251e;
+    transform: scale(1.05);
+}
+
+.discovery-note {
+    margin-top: 35px;
+    letter-spacing: 3px;
+    font-size: 11px;
+    color: #69301f;
+}
+
+/* SCROLL ANIMATIONS */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* BACK TO TOP */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: #69301f;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.3s;
+    z-index: 999;
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#backToTop:hover {
+    background: #38251e;
+    transform: translateY(-5px);
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+    .island-discovery {
+        padding: 65px 15px;
+    }
+
+    .discovery-card {
+        padding: 35px 20px;
+    }
+
+    .discovery-heading p {
+        font-size: 14px;
+    }
+}
+
